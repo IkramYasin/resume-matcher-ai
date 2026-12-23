@@ -1,0 +1,60 @@
+{"created_at": "2025-06-14T08:53:12Z", "job_id": "J001", "preferred_skills": ["FastAPI", "SQL"], "required_skills": ["Python", "Git"], "title": "Python Developer"}
+{"created_at": "2025-05-09T13:47:38Z", "job_id": "J002", "preferred_skills": ["git ", "PYTHON"], "required_skills": ["JS", "html", "CSS"], "title": "Frontend Developer"}
+{"created_at": "2025-02-28T14:19:39Z", "job_id": "J003", "preferred_skills": ["FastAPI", "NodeJS"], "required_skills": ["python ", "Sql"], "title": "Backend Developer"}
+{"created_at": "2025-03-26T19:57:15Z", "job_id": "J004", "preferred_skills": ["Data Analysis", "Sql"], "required_skills": ["python ", "Machine Learning"], "title": "Machine Learning Intern"}
+{"created_at": "2025-05-18T07:42:40Z", "job_id": "J005", "preferred_skills": ["machine learning", "Git"], "required_skills": ["PYTHON", "sql ", "DataAnalytics"], "title": "Data Analyst"}
+{"created_at": "2025-03-01T13:53:59Z", "job_id": "J006", "preferred_skills": ["Git", "sql "], "required_skills": ["dart ", "Flutter"], "title": "Flutter Developer"}
+{"created_at": "2025-05-22T12:35:54Z", "job_id": "J007", "preferred_skills": ["HTML", "CSS"], "required_skills": ["JS", "node js", "sql "], "title": "Full Stack Developer"}
+{"created_at": "2025-06-15T04:48:53Z", "job_id": "J008", "preferred_skills": ["DataAnalytics", "fastapi"], "required_skills": ["Python", "ML"], "title": "AI Research Assistant"}
+{"created_at": "2025-03-03T18:59:53Z", "job_id": "J009", "preferred_skills": ["FastAPI", "Sql"], "required_skills": ["PYTHON", "Git"], "title": "Python Developer 2"}
+{"created_at": "2025-03-06T07:21:24Z", "job_id": "J010", "preferred_skills": ["git ", "Python"], "required_skills": ["JS", "HTML", "CSS"], "title": "Frontend Developer 2"}
+{"created_at": "2025-03-04T01:03:53Z", "job_id": "J011", "preferred_skills": ["FastAPI", "NodeJS"], "required_skills": ["PYTHON", "SQL"], "title": "Backend Developer 2"}
+{"created_at": "2025-05-11T02:32:26Z", "job_id": "J012", "preferred_skills": ["Data Analysis", "Sql"], "required_skills": ["Python", "ML"], "title": "Machine Learning Intern 2"}
+{"created_at": "2025-02-21T11:58:46Z", "job_id": "J013", "preferred_skills": ["machine learning", "Git"], "required_skills": ["PYTHON", "Sql", "data analysis"], "title": "Data Analyst 2"}
+{"created_at": "2025-02-19T20:06:45Z", "job_id": "J014", "preferred_skills": ["Git", "sql "], "required_skills": ["Dart", "Flutter"], "title": "Flutter Developer 2"}
+{"created_at": "2025-03-27T02:15:13Z", "job_id": "J015", "preferred_skills": ["HTML", "css "], "required_skills": ["JavaScript", "node js", "SQL"], "title": "Full Stack Developer 2"}
+{"created_at": "2025-04-06T17:55:43Z", "job_id": "J016", "preferred_skills": ["Data Analysis", "fastapi"], "required_skills": ["PYTHON", "machine learning"], "title": "AI Research Assistant 2"}
+{"created_at": "2025-06-10T22:31:13Z", "job_id": "J017", "preferred_skills": ["fastapi", "SQL"], "required_skills": ["python ", "git "], "title": "Python Developer 3"}
+{"created_at": "2025-06-05T04:30:59Z", "job_id": "J018", "preferred_skills": ["git ", "Python"], "required_skills": ["javascript ", "HTML", "CSS"], "title": "Frontend Developer 3"}
+{"created_at": "2025-02-20T16:56:35Z", "job_id": "J019", "preferred_skills": ["FastAPI", "NodeJS"], "required_skills": ["Python", "sql "], "title": "Backend Developer 3"}
+{"created_at": "2025-06-22T10:03:34Z", "job_id": "J020", "preferred_skills": ["data analysis", "SQL"], "required_skills": ["Python", "Machine Learning"], "title": "Machine Learning Intern 3"}
+{"created_at": "2025-03-07T14:57:49Z", "job_id": "J021", "preferred_skills": ["Machine Learning", "Git"], "required_skills": ["python ", "SQL", "DataAnalytics"], "title": "Data Analyst 3"}
+{"created_at": "2025-02-02T00:56:33Z", "job_id": "J022", "preferred_skills": ["git ", "Sql"], "required_skills": ["dart ", "Flutter"], "title": "Flutter Developer 3"}
+{"created_at": "2025-03-06T07:00:45Z", "job_id": "J023", "preferred_skills": ["HTML", "CSS"], "required_skills": ["JS", "NodeJS", "SQL"], "title": "Full Stack Developer 3"}
+{"created_at": "2025-05-09T06:36:33Z", "job_id": "J024", "preferred_skills": ["data analysis", "fastapi"], "required_skills": ["Python", "Machine Learning"], "title": "AI Research Assistant 3"}
+{"created_at": "2025-01-10T15:19:04Z", "job_id": "J025", "preferred_skills": ["FastAPI", "SQL"], "required_skills": ["python ", "git "], "title": "Python Developer 4"}
+{"created_at": "2025-01-01T17:46:54Z", "job_id": "J026", "preferred_skills": ["Git", "python "], "required_skills": ["javascript ", "html", "CSS"], "title": "Frontend Developer 4"}
+{"created_at": "2025-05-02T09:08:05Z", "job_id": "J027", "preferred_skills": ["fastapi", "node js"], "required_skills": ["python ", "SQL"], "title": "Backend Developer 4"}
+{"created_at": "2025-01-05T23:56:13Z", "job_id": "J028", "preferred_skills": ["Data Analysis", "SQL"], "required_skills": ["PYTHON", "machine learning"], "title": "Machine Learning Intern 4"}
+{"created_at": "2025-04-02T22:59:57Z", "job_id": "J029", "preferred_skills": ["machine learning", "Git"], "required_skills": ["Python", "SQL", "DataAnalytics"], "title": "Data Analyst 4"}
+{"created_at": "2025-04-05T23:21:22Z", "job_id": "J030", "preferred_skills": ["git ", "sql "], "required_skills": ["Dart", "flutter "], "title": "Flutter Developer 4"}
+{"created_at": "2025-03-14T01:04:51Z", "job_id": "J031", "preferred_skills": ["html", "CSS"], "required_skills": ["JS", "NodeJS", "SQL"], "title": "Full Stack Developer 4"}
+{"created_at": "2025-01-09T15:55:47Z", "job_id": "J032", "preferred_skills": ["Data Analysis", "fastapi"], "required_skills": ["python ", "machine learning"], "title": "AI Research Assistant 4"}
+{"created_at": "2025-02-13T22:21:55Z", "job_id": "J033", "preferred_skills": ["fastapi", "sql "], "required_skills": ["python ", "git "], "title": "Python Developer 5"}
+{"created_at": "2025-05-10T17:45:48Z", "job_id": "J034", "preferred_skills": ["Git", "Python"], "required_skills": ["javascript ", "HTML", "CSS"], "title": "Frontend Developer 5"}
+{"created_at": "2025-02-14T04:17:10Z", "job_id": "J035", "preferred_skills": ["fastapi", "node js"], "required_skills": ["python ", "Sql"], "title": "Backend Developer 5"}
+{"created_at": "2025-03-23T06:58:00Z", "job_id": "J036", "preferred_skills": ["data analysis", "Sql"], "required_skills": ["PYTHON", "Machine Learning"], "title": "Machine Learning Intern 5"}
+{"created_at": "2025-04-03T11:32:35Z", "job_id": "J037", "preferred_skills": ["ML", "Git"], "required_skills": ["PYTHON", "Sql", "data analysis"], "title": "Data Analyst 5"}
+{"created_at": "2025-01-07T17:50:47Z", "job_id": "J038", "preferred_skills": ["git ", "Sql"], "required_skills": ["dart ", "Flutter"], "title": "Flutter Developer 5"}
+{"created_at": "2025-05-28T00:45:19Z", "job_id": "J039", "preferred_skills": ["HTML", "CSS"], "required_skills": ["JS", "node js", "Sql"], "title": "Full Stack Developer 5"}
+{"created_at": "2025-06-06T23:42:00Z", "job_id": "J040", "preferred_skills": ["Data Analysis", "FastAPI"], "required_skills": ["python ", "Machine Learning"], "title": "AI Research Assistant 5"}
+{"created_at": "2025-01-16T05:13:25Z", "job_id": "J041", "preferred_skills": ["FastAPI", "sql "], "required_skills": ["Python", "Git"], "title": "Python Developer 6"}
+{"created_at": "2025-02-20T01:50:15Z", "job_id": "J042", "preferred_skills": ["Git", "PYTHON"], "required_skills": ["JS", "html", "CSS"], "title": "Frontend Developer 6"}
+{"created_at": "2025-03-17T08:40:23Z", "job_id": "J043", "preferred_skills": ["FastAPI", "Node.js"], "required_skills": ["python ", "Sql"], "title": "Backend Developer 6"}
+{"created_at": "2025-06-16T08:09:28Z", "job_id": "J044", "preferred_skills": ["DataAnalytics", "sql "], "required_skills": ["PYTHON", "machine learning"], "title": "Machine Learning Intern 6"}
+{"created_at": "2025-01-22T20:22:32Z", "job_id": "J045", "preferred_skills": ["Machine Learning", "git "], "required_skills": ["python ", "Sql", "data analysis"], "title": "Data Analyst 6"}
+{"created_at": "2025-04-25T03:58:17Z", "job_id": "J046", "preferred_skills": ["Git", "Sql"], "required_skills": ["dart ", "Flutter"], "title": "Flutter Developer 6"}
+{"created_at": "2025-06-18T10:43:39Z", "job_id": "J047", "preferred_skills": ["HTML", "css "], "required_skills": ["JS", "Node.js", "SQL"], "title": "Full Stack Developer 6"}
+{"created_at": "2025-03-16T09:06:43Z", "job_id": "J048", "preferred_skills": ["data analysis", "fastapi"], "required_skills": ["PYTHON", "machine learning"], "title": "AI Research Assistant 6"}
+{"created_at": "2025-02-03T10:30:32Z", "job_id": "J049", "preferred_skills": ["fastapi", "SQL"], "required_skills": ["PYTHON", "git "], "title": "Python Developer 7"}
+{"created_at": "2025-03-18T20:31:40Z", "job_id": "J050", "preferred_skills": ["git ", "Python"], "required_skills": ["javascript ", "html", "CSS"], "title": "Frontend Developer 7"}
+{"created_at": "2025-05-25T19:26:45Z", "job_id": "J051", "preferred_skills": ["FastAPI", "Node.js"], "required_skills": ["python ", "Sql"], "title": "Backend Developer 7"}
+{"created_at": "2025-03-07T14:34:12Z", "job_id": "J052", "preferred_skills": ["data analysis", "SQL"], "required_skills": ["python ", "machine learning"], "title": "Machine Learning Intern 7"}
+{"created_at": "2025-06-18T17:22:03Z", "job_id": "J053", "preferred_skills": ["machine learning", "Git"], "required_skills": ["python ", "sql ", "data analysis"], "title": "Data Analyst 7"}
+{"created_at": "2025-03-28T01:02:42Z", "job_id": "J054", "preferred_skills": ["git ", "Sql"], "required_skills": ["Dart", "Flutter"], "title": "Flutter Developer 7"}
+{"created_at": "2025-02-06T11:50:37Z", "job_id": "J055", "preferred_skills": ["html", "CSS"], "required_skills": ["javascript ", "NodeJS", "Sql"], "title": "Full Stack Developer 7"}
+{"created_at": "2025-05-28T11:29:43Z", "job_id": "J056", "preferred_skills": ["data analysis", "fastapi"], "required_skills": ["python ", "Machine Learning"], "title": "AI Research Assistant 7"}
+{"created_at": "2025-06-03T16:36:45Z", "job_id": "J057", "preferred_skills": ["FastAPI", "Sql"], "required_skills": ["PYTHON", "git "], "title": "Python Developer 8"}
+{"created_at": "2025-06-01T13:28:12Z", "job_id": "J058", "preferred_skills": ["git ", "Python"], "required_skills": ["JavaScript", "HTML", "css "], "title": "Frontend Developer 8"}
+{"created_at": "2025-02-07T10:20:33Z", "job_id": "J059", "preferred_skills": ["FastAPI", "Node.js"], "required_skills": ["PYTHON", "Sql"], "title": "Backend Developer 8"}
+{"created_at": "2025-03-30T15:12:17Z", "job_id": "J060", "preferred_skills": ["Data Analysis", "SQL"], "required_skills": ["Python", "Machine Learning"], "title": "Machine Learning Intern 8"}
