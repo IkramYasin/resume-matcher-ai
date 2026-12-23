@@ -1,0 +1,5 @@
+# Pinned dependencies for a repeatable internship environment.
+fastapi==0.115.12
+pydantic==2.11.5
+scikit-learn==1.7.0
+pytest==8.4.0

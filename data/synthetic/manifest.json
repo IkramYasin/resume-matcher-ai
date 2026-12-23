@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "period_start": "2025-01-01T00:00:00Z",
+  "period_end": "2025-06-30T23:59:59Z",
+  "counts": {
+    "candidates": 300,
+    "jobs": 60,
+    "applications": 1200
+  },
+  "format": "JSON Lines (one JSON object per line)"
+}
